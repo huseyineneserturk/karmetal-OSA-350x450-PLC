@@ -1,0 +1,11 @@
+[
+  "Merhaba, ben Hüseyin Enes Ertürk. Bugünkü sorum şu: Karmetal OSA 350x450 PLC şerit testereye siber saldırı olursa, zarar gören kim olur?",
+  "Önce makineyi tanıyalım: 4 kilovatlık motor, şeridi dakikada 90 metreye kadar döndürüyor ve PLC paneliyle 50 farklı işi kendi başına kesiyor.",
+  "Makinede iki yol var: Üretimi yöneten kontrol yolu ve kapak açılınca motoru durduran emniyet yolu. Uzaktan bakım bağlantısı ise ikisinin kesiştiği yerde duruyor.",
+  "Bu bağlantıdan üç senaryo çıkardım ve olasılık, şiddet, maruziyetle puanladım. En kritiği: Saldırgan kapak kilidini uzaktan kapatıyor; operatör kapağı açıyor ama şerit durmuyor.",
+  "İkincisinde virüslü bir bakım bilgisayarı mengenenin sırasını bozuyor ve operatör parçayı düzeltirken mengene aniden kapanıyor.",
+  "Üçüncüsünün puanı düşük, ama şerit koparsa fırlayabilir. Şiddet bu kadar yüksekse, puana bakmadan öne alıyoruz.",
+  "Korunma iki katmanlı: Önce girişi zorlaştırıyoruz; ağı bölgelere ayırıp uzak erişimi VPN, MFA ve kişisel hesaplarla sınırlıyoruz. Sonra, saldırgan girse bile emniyet devresi bağımsız çalışıp makineyi durduruyor.",
+  "Diğer laboratuvarlarda da mantık aynı: Yama önce test edilir, olayda önce insan korunur, yapay zekâ emin değilse makine kesmez.",
+  "Kısacası bu makinede siber güvenlik, veriyi değil, operatörün elini korumak demek. Teşekkürler."
+]
