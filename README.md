@@ -86,49 +86,13 @@ Skor = **L** (olasılık) × **S** (şiddet) × **E** (maruziyet), her biri 1–
 
 ## Sunum videosu
 
-Yaklaşık 76 saniyelik video makineyi tanıtır, Lab föylerindeki tehdit senaryolarını anlatır ve savunma mimarisiyle kapanır. Seslendirme bana aittir.
+Yaklaşık 76 saniyelik video makineyi tanıtır, Lab föylerindeki tehdit senaryolarını anlatır ve savunma mimarisiyle kapanır.
 
 | | |
 | :-: | :-: |
 | <img src="docs/img/sahne-02-makine.jpg"/><br/><sub>Makine tanıtımı</sub> | <img src="docs/img/sahne-03-iki-yol.jpg"/><br/><sub>Lab 1 · İki yol, tek dijital kapı</sub> |
 | <img src="docs/img/sahne-04-senaryo1.jpg"/><br/><sub>Lab 3 · Senaryo 1 — Kritik 18</sub> | <img src="docs/img/sahne-05-senaryo3.jpg"/><br/><sub>Lab 3 · Senaryo 3 — S=3 öne alınır</sub> |
 | <img src="docs/img/sahne-06-savunma.jpg"/><br/><sub>Lab 2 + 4 · Savunma: iki katman</sub> | <img src="docs/img/sahne-07-lab5-7.jpg"/><br/><sub>Lab 5 · 6 · 7</sub> |
-
-<details>
-<summary><b>Seslendirme metni</b></summary>
-
-1. Merhaba, ben Hüseyin Enes Ertürk. Bugünkü sorum şu: Karmetal OSA 350x450 PLC şerit testereye siber saldırı olursa, zarar gören kim olur?
-2. Önce makineyi tanıyalım: 4 kilovatlık motor, şeridi dakikada 90 metreye kadar döndürüyor ve PLC paneliyle 50 farklı işi kendi başına kesiyor.
-3. Makinede iki yol var: Üretimi yöneten kontrol yolu ve kapak açılınca motoru durduran emniyet yolu. Uzaktan bakım bağlantısı ise ikisinin kesiştiği yerde duruyor.
-4. Bu bağlantıdan üç senaryo çıkardım ve olasılık, şiddet, maruziyetle puanladım. En kritiği: Saldırgan kapak kilidini uzaktan kapatıyor; operatör kapağı açıyor ama şerit durmuyor.
-5. İkincisinde virüslü bir bakım bilgisayarı mengenenin sırasını bozuyor ve operatör parçayı düzeltirken mengene aniden kapanıyor.
-6. Üçüncüsünün puanı düşük, ama şerit koparsa fırlayabilir. Şiddet bu kadar yüksekse, puana bakmadan öne alıyoruz.
-7. Korunma iki katmanlı: Önce girişi zorlaştırıyoruz; ağı bölgelere ayırıp uzak erişimi VPN, MFA ve kişisel hesaplarla sınırlıyoruz. Sonra, saldırgan girse bile emniyet devresi bağımsız çalışıp makineyi durduruyor.
-8. Diğer laboratuvarlarda da mantık aynı: Yama önce test edilir, olayda önce insan korunur, yapay zekâ emin değilse makine kesmez.
-9. Kısacası bu makinede siber güvenlik, veriyi değil, operatörün elini korumak demek. Teşekkürler.
-
-</details>
-
-<details>
-<summary><b>Videoyu kaynaktan üretmek</b></summary>
-
-Video, [Remotion](https://www.remotion.dev/) (React ile kod tabanlı video) ile hazırlandı; kaynak kodu [`sunum-video/`](sunum-video) klasöründe.
-
-```bash
-cd sunum-video
-npm install
-npm run studio          # tarayıcıda önizleme
-npm run render          # ../video/ klasörüne MP4 üretir
-```
-
-Yeni bir kayıtla güncellemek için (paragraf aralarında ~2 sn susarak kaydedin):
-
-```bash
-python -I scripts/prepare_recording.py kayit.m4a   # duraklamaları bulur, sesi temizler, sahneleri hizalar
-npm run render
-```
-
-</details>
 
 ---
 
@@ -138,5 +102,5 @@ npm run render
 ├── output/pdf/        Lab 1–7 föyleri ve SWOT analizi (PDF)
 ├── video/             Sunum videosu (MP4)
 ├── docs/img/          README görselleri
-└── sunum-video/       Videonun Remotion kaynak kodu
+└── sunum-video/       Videonun proje dosyaları
 ```
