@@ -4,7 +4,7 @@
 
 **Yazılım Mühendisliğinde Güncel Konular** · 7 laboratuvar föyü, SWOT analizi ve sunum videosu
 
-**Hüseyin Enes Ertürk** · 235541019 · Gece Şubesi
+**Hüseyin Enes Ertürk**
 
 <br/>
 
